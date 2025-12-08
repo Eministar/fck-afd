@@ -132,6 +132,16 @@ const Footer = () => {
             </button>
 
             <a
+              href="https://star-dev.xyz/imprint"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-foreground transition-colors"
+              aria-label="Impressum (öffnet in neuem Tab)"
+            >
+              Impressum
+            </a>
+
+            <a
               href="https://star-dev.xyz"
               target="_blank"
               rel="noopener noreferrer"
